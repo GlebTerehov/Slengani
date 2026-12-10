@@ -1,0 +1,10 @@
+# Deny all files unless explicitly needed for the runtime image.
+**
+!requirements.txt
+!bot.py
+!styles.py
+!texts.py
+!payments.py
+!characters/
+!characters/*.md
+!characters/*.txt

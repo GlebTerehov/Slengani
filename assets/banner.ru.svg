@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="СЛЕНГАНИ — GT WALKER">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071a14"/><stop offset=".48" stop-color="#070c0b"/><stop offset="1" stop-color="#10372b"/></linearGradient><linearGradient id="ink" x2="0" y2="1"><stop stop-color="#f0fff9"/><stop offset="1" stop-color="#9bbcaf"/></linearGradient><linearGradient id="edge"><stop stop-color="#0c382b"/><stop offset=".5" stop-color="#41f3b0"/><stop offset="1" stop-color="#0c382b"/></linearGradient><radialGradient id="glow"><stop stop-color="#23cc89" stop-opacity=".22"/><stop offset="1" stop-color="#23cc89" stop-opacity="0"/></radialGradient><pattern id="lines" width="56" height="56" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 0V56" stroke="#4be6aa" stroke-opacity=".09"/></pattern></defs>
+<rect width="1280" height="320" rx="12" fill="url(#bg)"/><rect width="1280" height="320" rx="12" fill="url(#lines)"/><ellipse cx="255" cy="150" rx="270" ry="190" fill="url(#glow)"/>
+<path d="M0 316H1280" stroke="url(#edge)" stroke-width="4"/><path d="M25 26H178M25 26V88M1255 294H1102M1255 294V232" stroke="#4be6aa" opacity=".48" stroke-width="2" fill="none"/>
+<g transform="translate(80 76)"><path d="M30 0H178L208 30V115L178 145H85L32 180V145H30L0 115V30Z" fill="#0a211a" stroke="#3bf1aa" stroke-width="3"/><path d="M35 44H169M35 70H143M35 96H111" stroke="#b6f5db" stroke-width="9" stroke-linecap="round"/><path d="M174 81L147 115H165L153 139L188 100H170Z" fill="#37eaa2"/></g>
+<text x="350" y="70" fill="#42dba2" font-family="Arial, sans-serif" font-size="17" font-weight="bold" letter-spacing="5">GT WALKER / TELEGRAM INLINE BOT</text>
+<text x="346" y="171" fill="url(#ink)" font-family="Arial, sans-serif" font-size="83" font-weight="800" letter-spacing="6">СЛЕНГАНИ</text>
+<path d="M351 194H1120" stroke="url(#edge)" stroke-width="2"/>
+<text x="350" y="229" fill="#b1d5c7" font-family="Arial, sans-serif" font-size="22" letter-spacing="2">ТВОЙ ТЕКСТ. ДРУГОЙ ХАРАКТЕР.</text>
+<text x="350" y="273" fill="#56bb98" font-family="Arial, sans-serif" font-size="15" letter-spacing="3">PYTHON  /  DEEPSEEK  /  REDIS  /  DOCKER</text>
+</svg>

@@ -1,0 +1,60 @@
+# ==========================================
+# Секреты и конфигурация (НЕЛЬЗЯ В РЕПОЗИТОРИЙ)
+# ==========================================
+.env
+*.env
+
+# ==========================================
+# База данных Redis и постоянные данные
+# ==========================================
+redis_data/
+*.rdb
+*.aof
+
+# Базы данных на случай использования SQLite/дампов
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# Кэш Python и Docker/системный мусор
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Логи работы бота
+*.log
+logs/
+
+# Настройки редакторов (VS Code, JetBrains, OS)
+.vscode/
+.idea/
+.DS_Store
+
+# Local settings and generated artifacts
+.env*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.bak
+*.log.*
+repomix-output*
+*.zip
+.stversions/
+
+# Extra local artifacts
+*.session
+*.session-journal
+*.dmp
+*.tar
+*.tar.gz
+*.7z
+.pytest_cache/
+.stfolder/
+.stignore
+Thumbs.db
