@@ -1,7 +1,8 @@
 <p align="center"><img src="assets/banner.svg" alt="Slengani — GT WALKER" width="100%"></p>
-<p align="center"><a href="#"><img src="assets/lang-en-active.svg" width="146" alt="English"></a>&nbsp;<a href="README.ru.md"><img src="assets/lang-ru-idle.svg" width="146" alt="Русский"></a></p>
+<p align="center"><a href="https://github.com/GlebTerehov/Slengani"><img src="assets/lang-en-active.svg" width="146" alt="English"></a>&nbsp;<a href="https://github.com/GlebTerehov/Slengani/blob/main/README.ru.md"><img src="assets/lang-ru-idle.svg" width="146" alt="Русский"></a></p>
 <p align="center"><a href="https://t.me/slengani_bot"><img src="assets/slengani-telegram.svg" width="224" alt="Open Slengani in Telegram"></a></p>
 <p align="center"><img src="https://img.shields.io/badge/Python-3.11-133e30?logo=python&logoColor=white" alt="Python 3.11"> <img src="https://img.shields.io/badge/aiogram-3-133e30" alt="aiogram 3"> <img src="https://img.shields.io/badge/Redis-7-133e30?logo=redis&logoColor=white" alt="Redis 7"> <img src="https://img.shields.io/badge/Docker-Compose-133e30?logo=docker&logoColor=white" alt="Docker Compose"></p>
+
 # Slengani — your message, a different personality
 
 Slengani is a Russian-language AI-powered Telegram bot that rewrites everyday messages in character-inspired styles. Its main feature is **inline mode**: transform text directly inside any chat without copying messages from a separate bot conversation.
